@@ -161,10 +161,12 @@ namespace BaiTapWinCode
                 hienthidanhsach();
                 return;
             }
+             Decimal luongTim;
+             bool laSo = Decimal.TryParse(tuKhoa, out luongTim);
             List<NhanVien> ketQua = new List<NhanVien>();
             foreach (NhanVien nv in listNV)
             {
-                if (nv.MaNV.ToLower().Contains(tuKhoa) || nv.TenNV.ToLower().Contains(tuKhoa) || nv.DiaChi.ToLower().Contains(tuKhoa) || nv.SDT.ToLower().Contains(tuKhoa) || nv.ChucVu.ToLower().Contains(tuKhoa) || nv.Luong.ToString().Contains(tuKhoa))
+                if (nv.MaNV.ToLower().Contains(tuKhoa) || nv.TenNV.ToLower().Contains(tuKhoa) || nv.DiaChi.ToLower().Contains(tuKhoa) || nv.SDT.ToLower().Contains(tuKhoa) || nv.ChucVu.ToLower().Contains(tuKhoa) || (laSo && nv.Luong.Equals(luongTim)))
                 {
                     ketQua.Add(nv);
                 }
