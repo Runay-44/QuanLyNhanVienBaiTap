@@ -99,7 +99,7 @@ namespace BaiTapWinCode
                 nv.Luong = luong;
                 listNV.Add(nv);
                 MessageBox.Show("Thêm nhân viên thành công!");
-                hienthidanhsach();
+               
                 lammoi();
             }
         }
@@ -135,7 +135,7 @@ namespace BaiTapWinCode
                 nv.Luong = luong;
                 dgvNhanVien.Refresh();
                 MessageBox.Show("Sửa nhân viên thành công!");
-                hienthidanhsach();
+              
                 lammoi();
             }
         }
@@ -156,7 +156,7 @@ namespace BaiTapWinCode
             {
                 listNV.Remove(nv);
                 MessageBox.Show("Xóa nhân viên thành công!");
-                hienthidanhsach();
+               
                 lammoi();
             }
         }
